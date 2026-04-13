@@ -1,0 +1,42 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "nand2tetris_vm",
+      "camelcase": "Nand2tetrisVm",
+      "title": "Nand2tetris Virtual Machine language",
+      "scope": "source.nand2tetris_vm",
+      "file-types": [
+        "vm"
+      ],
+      "injection-regex": "^nand2tetris_vm$",
+      "class-name": "TreeSitterNand2tetrisVm"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "VM language from the Nand2tetris course (https://nand2tetris.org)",
+    "authors": [
+      {
+        "name": "msiadak",
+        "email": "mike.siadak@gmail.com",
+        "url": ""
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/msiadak/tree-sitter-nand2tetris-vm",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
